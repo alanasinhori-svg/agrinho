@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável - Sustentabilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container text-overlay">
+            <h1>Sustentabilidade em Movimento</h1>
+            <p>Movimento agrícola, tecnologia e natureza lado a lado</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="introducao">
+            <h2>Sustentabilidade Ambiental na Prática</h2>
+            <p>A <strong>Produção Agrícola</strong> e o <strong>Meio Ambiente</strong> caminham juntos. O desafio atual é produzir de forma sustentável, reduzindo impactos ambientais como poluição, desmatamento e desperdício.</p>
+            
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80" alt="Uma fazenda sustentável com árvores e plantações" class="img-responsiva">
+        </section>
+
+        <section class="pilares">
+            <div class="card">
+                <h3>Tecnologias Limpas</h3>
+                <p>A produção sustentável reduz impactos ambientais com uso consciente de recursos, menos desperdício e tecnologias limpas.</p>
+            </div>
+
+            <div class="card">
+                <h3>Agronegócio Responsável</h3>
+                <p>O agronegócio sustentável preserva solo, água e florestas, produzindo alimentos de forma responsável.</p>
+            </div>
+
+            <div class="card">
+                <h3>Reciclagem e Reuso</h3>
+                <p>A reciclagem reaproveita resíduos, reduzindo lixo, poluição e consumo de recursos naturais.</p>
+            </div>
+        </section>
+
+        <section class="jogo-container">
+            <h2>🎮 Jogo 1: Eco-Fazendeiro</h2>
+            <p>Sua plantação de tomates foi atacada por pulgões (pragas)! O que você vai fazer para salvar a horta de forma ecológica?</p>
+            
+            <div class="opcoes-jogos">
+                <button onclick="jogarEco(1)" class="btn btn-opcao">⚠️ Usar Pesticida Químico</button>
+                <button onclick="jogarEco(2)" class="btn btn-opcao">🐞 Soltar Joaninhas na Horta</button>
+                <button onclick="jogarEco(3)" class="btn btn-opcao">⏳ Não fazer nada e esperar</button>
+            </div>
+
+            <div id="resultado-jogo" class="escondido feedback">
+                <p id="texto-resultado"></p>
+            </div>
+        </section>
+
+        <section class="jogo-container">
+            <h2>🧮 Jogo 2: Desafio Matemático Ecológico</h2>
+            <p>Para reflorestar uma área da fazenda, precisamos calcular a distribuição das novas árvores. Veja o desafio abaixo:</p>
+            
+            <div class="desafio-visual">
+                <div class="linha-decorativa">
+                    🌳 + 🌳 + 🌳 = 15 árvores
+                </div>
+                <div class="linha-decorativa">
+                    🌳 + 🌾 + 🌾 = 11 plantas
+                </div>
+                <p class="pergunta-matematica"><strong>Quanto vale: 🌳 + 🌾 = ?</strong></p>
+            </div>
+
+            <div class="opcoes-jogos">
+                <button onclick="verificarMatematica(6)" class="btn btn-mat">6</button>
+                <button onclick="verificarMatematica(8)" class="btn btn-mat">8</button>
+                <button onclick="verificarMatematica(10)" class="btn btn-mat">10</button>
+            </div>
+
+            <div id="resultado-matematica" class="escondido feedback">
+                <p id="texto-matematica"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Cultivando um Futuro Sustentável</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
